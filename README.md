@@ -99,7 +99,7 @@ String de conexão usada no projeto:
 _connectionString = @"Server=localhost\sqlexpress;Database=LojaDb;Trusted_Connection=True;TrustServerCertificate=True;";
 ```
 
-Caso seu SQL Server tenha outro nome de instância, altere o trecho:
+Caso seu SQL Server tenha outro nome de instância, altere o trecho para:
 
 ```text
 localhost\sqlexpress
@@ -223,7 +223,7 @@ END;
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/LojaConsole.git
+git clone git clone https://github.com/Kinu1/LojaCRUD
 ```
 
 Entre na pasta do projeto:
